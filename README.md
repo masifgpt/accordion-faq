@@ -44,21 +44,15 @@ accordion-faq/
 
 ## Live Demo
 
-🔗 [View Live Demo](https://your-project.vercel.app)
+🔗 [View Live Demo](https://accordion-faq-eight.vercel.app/)
 
 ---
 
 ## GitHub Repository
 
-🔗 [GitHub Repository](https://github.com/yourusername/accordion-faq)
-
+🔗 [GitHub Repository](https://github.com/masifgpt/accordion-faq)
 ---
 
-## Preview
-
-![Preview](assets/preview.png)
-
----
 
 ## Run Locally
 
